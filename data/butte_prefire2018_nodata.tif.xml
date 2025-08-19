@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="en"><Esri><CreaDate>20250812</CreaDate><CreaTime>12434500</CreaTime><ArcGISFormat>1.0</ArcGISFormat><SyncOnce>TRUE</SyncOnce><DataProperties><lineage><Process ToolSource="c:\program files\arcgis\pro\Resources\ArcToolbox\toolboxes\Spatial Analyst Tools.tbx\RasterCalculator" Date="20250812" Time="124345">RasterCalculator Con("butte_prefire2018.tif" != 0, "butte_prefire2018.tif") D:\personal\scikit_learn\LULC_ML\data\butte_prefire2018_nodata.tif</Process></lineage></DataProperties></Esri></metadata>

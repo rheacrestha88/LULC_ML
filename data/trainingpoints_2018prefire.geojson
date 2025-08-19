@@ -1,0 +1,2505 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "id": 0,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.56517288308957,
+                    39.781757426434773
+                ]
+            },
+            "properties": {
+                "FID": 0,
+                "Shape_Leng": 0.0016140168456499999,
+                "Shape_Area": 1.5823177125999999e-07,
+                "class": "Forest",
+                "ORIG_FID": 0,
+                "b1_prefire": 0.0166449994,
+                "b2_prefire": 0.0390300006,
+                "b3_prefire": 0.0227499995,
+                "b4_prefire": 0.327944994,
+                "b5_prefire": 0.136050001,
+                "b6_prefire": 0.0537150018,
+                "b7_prefire": 0.870257974
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 1,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.56389142728011,
+                    39.781703776523791
+                ]
+            },
+            "properties": {
+                "FID": 1,
+                "Shape_Leng": 0.00110651110474,
+                "Shape_Area": 7.6380770636899995e-08,
+                "class": "Forest",
+                "ORIG_FID": 1,
+                "b1_prefire": 0.0128225004,
+                "b2_prefire": 0.0307800006,
+                "b3_prefire": 0.0184599999,
+                "b4_prefire": 0.249542996,
+                "b5_prefire": 0.0919675007,
+                "b6_prefire": 0.0368850008,
+                "b7_prefire": 0.862240016
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 2,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.59515126506788,
+                    39.799075119511151
+                ]
+            },
+            "properties": {
+                "FID": 2,
+                "Shape_Leng": 0.00110862890957,
+                "Shape_Area": 7.6158672753600001e-08,
+                "class": "Forest",
+                "ORIG_FID": 2,
+                "b1_prefire": 0.0190236997,
+                "b2_prefire": 0.0432237014,
+                "b3_prefire": 0.0265037008,
+                "b4_prefire": 0.351539999,
+                "b5_prefire": 0.121996999,
+                "b6_prefire": 0.0447912998,
+                "b7_prefire": 0.85978502
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 3,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.59178151900485,
+                    39.799892662028043
+                ]
+            },
+            "properties": {
+                "FID": 3,
+                "Shape_Leng": 0.00118781841376,
+                "Shape_Area": 8.7777859582100005e-08,
+                "class": "Forest",
+                "ORIG_FID": 3,
+                "b1_prefire": 0.0194774996,
+                "b2_prefire": 0.0378887989,
+                "b3_prefire": 0.0231624991,
+                "b4_prefire": 0.343111008,
+                "b5_prefire": 0.121776998,
+                "b6_prefire": 0.0454787984,
+                "b7_prefire": 0.873522997
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 4,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.61170411124337,
+                    39.80422496448071
+                ]
+            },
+            "properties": {
+                "FID": 4,
+                "Shape_Leng": 0.00119432620832,
+                "Shape_Area": 8.9029281842199999e-08,
+                "class": "Forest",
+                "ORIG_FID": 4,
+                "b1_prefire": 0.0191338006,
+                "b2_prefire": 0.0372424982,
+                "b3_prefire": 0.0228599999,
+                "b4_prefire": 0.269836992,
+                "b5_prefire": 0.116539001,
+                "b6_prefire": 0.0462487005,
+                "b7_prefire": 0.843797982
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 5,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.43477839817577,
+                    39.789855052587519
+                ]
+            },
+            "properties": {
+                "FID": 5,
+                "Shape_Leng": 0.00143793894156,
+                "Shape_Area": 1.2726988143500001e-07,
+                "class": "Forest",
+                "ORIG_FID": 5,
+                "b1_prefire": 0.0175663009,
+                "b2_prefire": 0.0354274996,
+                "b3_prefire": 0.0217461996,
+                "b4_prefire": 0.328700989,
+                "b5_prefire": 0.112029001,
+                "b6_prefire": 0.0428937003,
+                "b7_prefire": 0.87589401
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 6,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.43041775803779,
+                    39.791510571597684
+                ]
+            },
+            "properties": {
+                "FID": 6,
+                "Shape_Leng": 0.00083910799614100005,
+                "Shape_Area": 4.3301581770399999e-08,
+                "class": "Forest",
+                "ORIG_FID": 6,
+                "b1_prefire": 0.0135238003,
+                "b2_prefire": 0.0280025005,
+                "b3_prefire": 0.0165350009,
+                "b4_prefire": 0.245609999,
+                "b5_prefire": 0.0783274993,
+                "b6_prefire": 0.0298449993,
+                "b7_prefire": 0.873848021
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 7,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.43173920361976,
+                    39.790735750765108
+                ]
+            },
+            "properties": {
+                "FID": 7,
+                "Shape_Leng": 0.00101958448478,
+                "Shape_Area": 6.4822215402499993e-08,
+                "class": "Forest",
+                "ORIG_FID": 7,
+                "b1_prefire": 0.0180888008,
+                "b2_prefire": 0.0389750004,
+                "b3_prefire": 0.0246063005,
+                "b4_prefire": 0.311650991,
+                "b5_prefire": 0.0971511975,
+                "b6_prefire": 0.0404325016,
+                "b7_prefire": 0.85364598
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 8,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.40957567484006,
+                    39.750009287398726
+                ]
+            },
+            "properties": {
+                "FID": 8,
+                "Shape_Leng": 0.0010846868336899999,
+                "Shape_Area": 7.2967094140599996e-08,
+                "class": "Forest",
+                "ORIG_FID": 8,
+                "b1_prefire": 0.0172224995,
+                "b2_prefire": 0.0388099998,
+                "b3_prefire": 0.0262150001,
+                "b4_prefire": 0.319887012,
+                "b5_prefire": 0.105745003,
+                "b6_prefire": 0.042962499,
+                "b7_prefire": 0.848513007
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 9,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.4063631429493,
+                    39.751097840717378
+                ]
+            },
+            "properties": {
+                "FID": 9,
+                "Shape_Leng": 0.0011483294887499999,
+                "Shape_Area": 8.1852078346400002e-08,
+                "class": "Forest",
+                "ORIG_FID": 9,
+                "b1_prefire": 0.0189549997,
+                "b2_prefire": 0.0445575006,
+                "b3_prefire": 0.0291300006,
+                "b4_prefire": 0.42535001,
+                "b5_prefire": 0.119906999,
+                "b6_prefire": 0.0491225012,
+                "b7_prefire": 0.871809006
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 10,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.40597635938899,
+                    39.749230266004012
+                ]
+            },
+            "properties": {
+                "FID": 10,
+                "Shape_Leng": 0.00096910716952099997,
+                "Shape_Area": 5.8473193311799997e-08,
+                "class": "Forest",
+                "ORIG_FID": 10,
+                "b1_prefire": 0.0160674993,
+                "b2_prefire": 0.0348500013,
+                "b3_prefire": 0.0223650001,
+                "b4_prefire": 0.326487988,
+                "b5_prefire": 0.092352502,
+                "b6_prefire": 0.0365274996,
+                "b7_prefire": 0.871779978
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 11,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.40366433186263,
+                    39.748819448923435
+                ]
+            },
+            "properties": {
+                "FID": 11,
+                "Shape_Leng": 0.0010845292625600001,
+                "Shape_Area": 7.3177564860599995e-08,
+                "class": "Forest",
+                "ORIG_FID": 11,
+                "b1_prefire": 0.0131799998,
+                "b2_prefire": 0.0293774996,
+                "b3_prefire": 0.0185975004,
+                "b4_prefire": 0.289638013,
+                "b5_prefire": 0.0868249983,
+                "b6_prefire": 0.0340799987,
+                "b7_prefire": 0.879329026
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 12,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.40412656724351,
+                    39.764852000051434
+                ]
+            },
+            "properties": {
+                "FID": 12,
+                "Shape_Leng": 0.00136384633431,
+                "Shape_Area": 1.1459313728699999e-07,
+                "class": "Forest",
+                "ORIG_FID": 12,
+                "b1_prefire": 0.0223375,
+                "b2_prefire": 0.0426188,
+                "b3_prefire": 0.0284838006,
+                "b4_prefire": 0.32841301,
+                "b5_prefire": 0.130206004,
+                "b6_prefire": 0.0526561998,
+                "b7_prefire": 0.840381026
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 13,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.52971805081785,
+                    39.660074144080404
+                ]
+            },
+            "properties": {
+                "FID": 13,
+                "Shape_Leng": 0.0010238165613199999,
+                "Shape_Area": 6.5304210251399995e-08,
+                "class": "Forest",
+                "ORIG_FID": 13,
+                "b1_prefire": 0.0122450003,
+                "b2_prefire": 0.0319349989,
+                "b3_prefire": 0.0199861992,
+                "b4_prefire": 0.237690002,
+                "b5_prefire": 0.0783412978,
+                "b6_prefire": 0.0329937004,
+                "b7_prefire": 0.844873011
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 14,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.52656670331977,
+                    39.658419167760186
+                ]
+            },
+            "properties": {
+                "FID": 14,
+                "Shape_Leng": 0.0010829741331399999,
+                "Shape_Area": 7.2036014294999998e-08,
+                "class": "Forest",
+                "ORIG_FID": 14,
+                "b1_prefire": 0.0132900001,
+                "b2_prefire": 0.0323200002,
+                "b3_prefire": 0.0208663009,
+                "b4_prefire": 0.211895004,
+                "b5_prefire": 0.0773511976,
+                "b6_prefire": 0.0337637998,
+                "b7_prefire": 0.820707023
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 15,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.52141050003472,
+                    39.659505289439565
+                ]
+            },
+            "properties": {
+                "FID": 15,
+                "Shape_Leng": 0.00116183552277,
+                "Shape_Area": 8.4227047338500004e-08,
+                "class": "Forest",
+                "ORIG_FID": 15,
+                "b1_prefire": 0.0191063005,
+                "b2_prefire": 0.0420549996,
+                "b3_prefire": 0.0305599999,
+                "b4_prefire": 0.268146008,
+                "b5_prefire": 0.106074996,
+                "b6_prefire": 0.0476237014,
+                "b7_prefire": 0.79538399
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 16,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.47050318322776,
+                    39.682087410382927
+                ]
+            },
+            "properties": {
+                "FID": 16,
+                "Shape_Leng": 0.00096288563918100003,
+                "Shape_Area": 5.7790937214200002e-08,
+                "class": "Forest",
+                "ORIG_FID": 16,
+                "b1_prefire": 0.0142524997,
+                "b2_prefire": 0.0306150001,
+                "b3_prefire": 0.0200549997,
+                "b4_prefire": 0.244812995,
+                "b5_prefire": 0.0902075022,
+                "b6_prefire": 0.0368300006,
+                "b7_prefire": 0.848565996
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 17,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.47314268952266,
+                    39.683494709248009
+                ]
+            },
+            "properties": {
+                "FID": 17,
+                "Shape_Leng": 0.00126068989978,
+                "Shape_Area": 9.9189421251499998e-08,
+                "class": "Forest",
+                "ORIG_FID": 17,
+                "b1_prefire": 0.0148024997,
+                "b2_prefire": 0.0340799987,
+                "b3_prefire": 0.0200824998,
+                "b4_prefire": 0.268736988,
+                "b5_prefire": 0.102747001,
+                "b6_prefire": 0.041367501,
+                "b7_prefire": 0.860934019
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 18,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.47175655633329,
+                    39.686962017333393
+                ]
+            },
+            "properties": {
+                "FID": 18,
+                "Shape_Leng": 0.0017303550087400001,
+                "Shape_Area": 1.8547311657699999e-07,
+                "class": "Forest",
+                "ORIG_FID": 18,
+                "b1_prefire": 0.0152150001,
+                "b2_prefire": 0.0370500013,
+                "b3_prefire": 0.0227224994,
+                "b4_prefire": 0.322912991,
+                "b5_prefire": 0.113554999,
+                "b6_prefire": 0.0438699983,
+                "b7_prefire": 0.868516982
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 19,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.47294472423256,
+                    39.697706667052117
+                ]
+            },
+            "properties": {
+                "FID": 19,
+                "Shape_Leng": 0.00127653335995,
+                "Shape_Area": 1.0061808628199999e-07,
+                "class": "Forest",
+                "ORIG_FID": 19,
+                "b1_prefire": 0.0195599999,
+                "b2_prefire": 0.0393325016,
+                "b3_prefire": 0.0234099999,
+                "b4_prefire": 0.319694996,
+                "b5_prefire": 0.127593994,
+                "b6_prefire": 0.0504150018,
+                "b7_prefire": 0.863539994
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 20,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.47103243688525,
+                    39.699200935527521
+                ]
+            },
+            "properties": {
+                "FID": 20,
+                "Shape_Leng": 0.0011167121804399999,
+                "Shape_Area": 7.7914818211800001e-08,
+                "class": "Forest",
+                "ORIG_FID": 20,
+                "b1_prefire": 0.0156274997,
+                "b2_prefire": 0.0346850008,
+                "b3_prefire": 0.0207150001,
+                "b4_prefire": 0.276547015,
+                "b5_prefire": 0.104341999,
+                "b6_prefire": 0.0448600017,
+                "b7_prefire": 0.860628009
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 21,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.47611687658183,
+                    39.698734430314062
+                ]
+            },
+            "properties": {
+                "FID": 21,
+                "Shape_Leng": 0.0014482297188899999,
+                "Shape_Area": 1.2979143998400001e-07,
+                "class": "Forest",
+                "ORIG_FID": 21,
+                "b1_prefire": 0.0189824998,
+                "b2_prefire": 0.0380400009,
+                "b3_prefire": 0.0239049997,
+                "b4_prefire": 0.291204989,
+                "b5_prefire": 0.129587993,
+                "b6_prefire": 0.0515150018,
+                "b7_prefire": 0.848275006
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 22,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.45360645025727,
+                    39.712908916896623
+                ]
+            },
+            "properties": {
+                "FID": 22,
+                "Shape_Leng": 0.0021747632452500001,
+                "Shape_Area": 2.8744528434799998e-07,
+                "class": "Forest",
+                "ORIG_FID": 22,
+                "b1_prefire": 0.0165075008,
+                "b2_prefire": 0.0329799987,
+                "b3_prefire": 0.0203437991,
+                "b4_prefire": 0.276259005,
+                "b5_prefire": 0.117390998,
+                "b6_prefire": 0.0529999994,
+                "b7_prefire": 0.862820983
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 23,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.50551940271416,
+                    39.874819446345441
+                ]
+            },
+            "properties": {
+                "FID": 23,
+                "Shape_Leng": 0.0011535435098199999,
+                "Shape_Area": 8.2930384199900006e-08,
+                "class": "Forest",
+                "ORIG_FID": 23,
+                "b1_prefire": 0.0129049998,
+                "b2_prefire": 0.0306700002,
+                "b3_prefire": 0.0189549997,
+                "b4_prefire": 0.283643007,
+                "b5_prefire": 0.0836350024,
+                "b6_prefire": 0.0357300006,
+                "b7_prefire": 0.87471801
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 24,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.50251909431347,
+                    39.878447238365538
+                ]
+            },
+            "properties": {
+                "FID": 24,
+                "Shape_Leng": 0.00117987630445,
+                "Shape_Area": 8.6540990555099995e-08,
+                "class": "Forest",
+                "ORIG_FID": 24,
+                "b1_prefire": 0.0102925003,
+                "b2_prefire": 0.0219525006,
+                "b3_prefire": 0.0140324999,
+                "b4_prefire": 0.201362997,
+                "b5_prefire": 0.0618549995,
+                "b6_prefire": 0.0242075007,
+                "b7_prefire": 0.869705021
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 25,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.49900518400722,
+                    39.878320668989822
+                ]
+            },
+            "properties": {
+                "FID": 25,
+                "Shape_Leng": 0.00166929433072,
+                "Shape_Area": 1.71326492883e-07,
+                "class": "Forest",
+                "ORIG_FID": 25,
+                "b1_prefire": 0.0119700003,
+                "b2_prefire": 0.0266824998,
+                "b3_prefire": 0.0167274997,
+                "b4_prefire": 0.271899998,
+                "b5_prefire": 0.0743400007,
+                "b6_prefire": 0.0284975003,
+                "b7_prefire": 0.884088993
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 26,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.49342476539134,
+                    39.882629710457799
+                ]
+            },
+            "properties": {
+                "FID": 26,
+                "Shape_Leng": 0.00086576055258300001,
+                "Shape_Area": 4.6581593681900002e-08,
+                "class": "Forest",
+                "ORIG_FID": 26,
+                "b1_prefire": 0.0122450003,
+                "b2_prefire": 0.0254999995,
+                "b3_prefire": 0.0166724995,
+                "b4_prefire": 0.226388007,
+                "b5_prefire": 0.0787125006,
+                "b6_prefire": 0.0318524987,
+                "b7_prefire": 0.862811983
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 27,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.5500685464759,
+                    39.877506036259035
+                ]
+            },
+            "properties": {
+                "FID": 27,
+                "Shape_Leng": 0.00058093664031800001,
+                "Shape_Area": 2.1020184589599999e-08,
+                "class": "Forest",
+                "ORIG_FID": 27,
+                "b1_prefire": 0.0127675002,
+                "b2_prefire": 0.0308212992,
+                "b3_prefire": 0.0183774997,
+                "b4_prefire": 0.276410013,
+                "b5_prefire": 0.0932738036,
+                "b6_prefire": 0.0370362997,
+                "b7_prefire": 0.875316978
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 28,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.54728181714964,
+                    39.870235965963218
+                ]
+            },
+            "properties": {
+                "FID": 28,
+                "Shape_Leng": 0.00092776915268599997,
+                "Shape_Area": 5.3067917808300002e-08,
+                "class": "Forest",
+                "ORIG_FID": 28,
+                "b1_prefire": 0.0133999996,
+                "b2_prefire": 0.0317286998,
+                "b3_prefire": 0.0194774996,
+                "b4_prefire": 0.26048699,
+                "b5_prefire": 0.0981687978,
+                "b6_prefire": 0.0370362997,
+                "b7_prefire": 0.860858023
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 29,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.54152495130558,
+                    39.861963474988343
+                ]
+            },
+            "properties": {
+                "FID": 29,
+                "Shape_Leng": 0.0016677470334399999,
+                "Shape_Area": 1.7185862957e-07,
+                "class": "Forest",
+                "ORIG_FID": 29,
+                "b1_prefire": 0.0151875,
+                "b2_prefire": 0.0368300006,
+                "b3_prefire": 0.0233549997,
+                "b4_prefire": 0.320464998,
+                "b5_prefire": 0.123070002,
+                "b6_prefire": 0.0464274995,
+                "b7_prefire": 0.864144027
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 30,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.60623903757231,
+                    39.749071079223818
+                ]
+            },
+            "properties": {
+                "FID": 30,
+                "Shape_Leng": 0.0016092383986299999,
+                "Shape_Area": 1.6016243059799999e-07,
+                "class": "Urban",
+                "ORIG_FID": 30,
+                "b1_prefire": 0.0572074987,
+                "b2_prefire": 0.0834150016,
+                "b3_prefire": 0.112675004,
+                "b4_prefire": 0.231034994,
+                "b5_prefire": 0.278636992,
+                "b6_prefire": 0.172707006,
+                "b7_prefire": 0.344359994
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 31,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.62130035630875,
+                    39.762587646678412
+                ]
+            },
+            "properties": {
+                "FID": 31,
+                "Shape_Leng": 0.00200909620285,
+                "Shape_Area": 2.5165943223400002e-07,
+                "class": "Urban",
+                "ORIG_FID": 31,
+                "b1_prefire": 0.160937995,
+                "b2_prefire": 0.178042993,
+                "b3_prefire": 0.195368007,
+                "b4_prefire": 0.258590013,
+                "b5_prefire": 0.248195007,
+                "b6_prefire": 0.222674996,
+                "b7_prefire": 0.139269993
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 32,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.61321306066931,
+                    39.750939873754291
+                ]
+            },
+            "properties": {
+                "FID": 32,
+                "Shape_Leng": 0.0039889916653999997,
+                "Shape_Area": 9.7275992440099993e-07,
+                "class": "Urban",
+                "ORIG_FID": 32,
+                "b1_prefire": 0.405591011,
+                "b2_prefire": 0.468539,
+                "b3_prefire": 0.505375028,
+                "b4_prefire": 0.57030201,
+                "b5_prefire": 0.465514004,
+                "b6_prefire": 0.221946001,
+                "b7_prefire": 0.0603596009
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 33,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.62400991366147,
+                    39.753925150114917
+                ]
+            },
+            "properties": {
+                "FID": 33,
+                "Shape_Leng": 0.0021431847290100002,
+                "Shape_Area": 2.8486271107399999e-07,
+                "class": "Urban",
+                "ORIG_FID": 33,
+                "b1_prefire": 0.158805996,
+                "b2_prefire": 0.211647004,
+                "b3_prefire": 0.233798996,
+                "b4_prefire": 0.295646012,
+                "b5_prefire": 0.265657991,
+                "b6_prefire": 0.189950004,
+                "b7_prefire": 0.116815999
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 34,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.62630910049656,
+                    39.756460384170552
+                ]
+            },
+            "properties": {
+                "FID": 34,
+                "Shape_Leng": 0.0013977235445200001,
+                "Shape_Area": 1.21842361957e-07,
+                "class": "Urban",
+                "ORIG_FID": 34,
+                "b1_prefire": 0.110625997,
+                "b2_prefire": 0.144725993,
+                "b3_prefire": 0.166149005,
+                "b4_prefire": 0.220942006,
+                "b5_prefire": 0.182497993,
+                "b6_prefire": 0.149992004,
+                "b7_prefire": 0.141553
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 35,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.58940931622156,
+                    39.776841457703441
+                ]
+            },
+            "properties": {
+                "FID": 35,
+                "Shape_Leng": 0.0039310138097399996,
+                "Shape_Area": 9.3329958686799998e-07,
+                "class": "Urban",
+                "ORIG_FID": 35,
+                "b1_prefire": 0.237029999,
+                "b2_prefire": 0.284853011,
+                "b3_prefire": 0.310220987,
+                "b4_prefire": 0.370130002,
+                "b5_prefire": 0.289582014,
+                "b6_prefire": 0.151230007,
+                "b7_prefire": 0.0880556032
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 36,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.58112928602102,
+                    39.775740129838447
+                ]
+            },
+            "properties": {
+                "FID": 36,
+                "Shape_Leng": 0.0044526212547299996,
+                "Shape_Area": 1.2377464438700001e-06,
+                "class": "Urban",
+                "ORIG_FID": 36,
+                "b1_prefire": 0.293157011,
+                "b2_prefire": 0.354014993,
+                "b3_prefire": 0.384389013,
+                "b4_prefire": 0.482549995,
+                "b5_prefire": 0.367614001,
+                "b6_prefire": 0.179389998,
+                "b7_prefire": 0.113227002
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 37,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.6086488064343,
+                    39.74382778860064
+                ]
+            },
+            "properties": {
+                "FID": 37,
+                "Shape_Leng": 0.00483889507548,
+                "Shape_Area": 1.3127256186800001e-06,
+                "class": "Urban",
+                "ORIG_FID": 37,
+                "b1_prefire": 0.361467987,
+                "b2_prefire": 0.422517985,
+                "b3_prefire": 0.458074987,
+                "b4_prefire": 0.475221008,
+                "b5_prefire": 0.474739999,
+                "b6_prefire": 0.416054994,
+                "b7_prefire": 0.0183716994
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 38,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.60970722476932,
+                    39.735224523700197
+                ]
+            },
+            "properties": {
+                "FID": 38,
+                "Shape_Leng": 0.0036488341081499999,
+                "Shape_Area": 8.0462686793200003e-07,
+                "class": "Urban",
+                "ORIG_FID": 38,
+                "b1_prefire": 0.0743400007,
+                "b2_prefire": 0.114793003,
+                "b3_prefire": 0.12263,
+                "b4_prefire": 0.252649993,
+                "b5_prefire": 0.184064999,
+                "b6_prefire": 0.170727998,
+                "b7_prefire": 0.346460998
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 39,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.58639914896109,
+                    39.794645608354692
+                ]
+            },
+            "properties": {
+                "FID": 39,
+                "Shape_Leng": 0.0022535513386400001,
+                "Shape_Area": 3.17177596015e-07,
+                "class": "Urban",
+                "ORIG_FID": 39,
+                "b1_prefire": 0.110255003,
+                "b2_prefire": 0.158270001,
+                "b3_prefire": 0.187722996,
+                "b4_prefire": 0.254658014,
+                "b5_prefire": 0.25622499,
+                "b6_prefire": 0.181315005,
+                "b7_prefire": 0.151307002
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 40,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.58828244290473,
+                    39.791945865016125
+                ]
+            },
+            "properties": {
+                "FID": 40,
+                "Shape_Leng": 0.00089523796022700003,
+                "Shape_Area": 4.9821080870599997e-08,
+                "class": "Urban",
+                "ORIG_FID": 40,
+                "b1_prefire": 0.0552549995,
+                "b2_prefire": 0.0786575004,
+                "b3_prefire": 0.0914174989,
+                "b4_prefire": 0.154282004,
+                "b5_prefire": 0.180572003,
+                "b6_prefire": 0.146280006,
+                "b7_prefire": 0.255861014
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 41,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.5792342445595,
+                    39.792512082131566
+                ]
+            },
+            "properties": {
+                "FID": 41,
+                "Shape_Leng": 0.00091775609060100005,
+                "Shape_Area": 5.2077688216299999e-08,
+                "class": "Urban",
+                "ORIG_FID": 41,
+                "b1_prefire": 0.0359775014,
+                "b2_prefire": 0.0611125007,
+                "b3_prefire": 0.0631475002,
+                "b4_prefire": 0.262852013,
+                "b5_prefire": 0.166492999,
+                "b6_prefire": 0.0924211964,
+                "b7_prefire": 0.612591982
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 42,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.59067538027348,
+                    39.815311462389168
+                ]
+            },
+            "properties": {
+                "FID": 42,
+                "Shape_Leng": 0.0020926909640800002,
+                "Shape_Area": 2.6721035792200001e-07,
+                "class": "Urban",
+                "ORIG_FID": 42,
+                "b1_prefire": 0.269190997,
+                "b2_prefire": 0.310743988,
+                "b3_prefire": 0.35027501,
+                "b4_prefire": 0.449660003,
+                "b5_prefire": 0.337597013,
+                "b6_prefire": 0.163590997,
+                "b7_prefire": 0.124241002
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 43,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.5811621577438,
+                    39.814491825157674
+                ]
+            },
+            "properties": {
+                "FID": 43,
+                "Shape_Leng": 0.00123348691147,
+                "Shape_Area": 8.8160663329799994e-08,
+                "class": "Urban",
+                "ORIG_FID": 43,
+                "b1_prefire": 0.0878700018,
+                "b2_prefire": 0.107257999,
+                "b3_prefire": 0.112070002,
+                "b4_prefire": 0.192975,
+                "b5_prefire": 0.172460005,
+                "b6_prefire": 0.136737004,
+                "b7_prefire": 0.265222996
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 44,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.61356886569374,
+                    39.761618706107164
+                ]
+            },
+            "properties": {
+                "FID": 44,
+                "Shape_Leng": 0.00376368862732,
+                "Shape_Area": 8.1465675052899995e-07,
+                "class": "Urban",
+                "ORIG_FID": 44,
+                "b1_prefire": 0.137535006,
+                "b2_prefire": 0.170782998,
+                "b3_prefire": 0.188987002,
+                "b4_prefire": 0.354784995,
+                "b5_prefire": 0.284633011,
+                "b6_prefire": 0.184587002,
+                "b7_prefire": 0.304901987
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 45,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.60542506789824,
+                    39.760607566776471
+                ]
+            },
+            "properties": {
+                "FID": 45,
+                "Shape_Leng": 0.0017825298687099999,
+                "Shape_Area": 1.9122986702599999e-07,
+                "class": "Urban",
+                "ORIG_FID": 45,
+                "b1_prefire": 0.0404875018,
+                "b2_prefire": 0.0723050013,
+                "b3_prefire": 0.0712324977,
+                "b4_prefire": 0.126960993,
+                "b5_prefire": 0.106308997,
+                "b6_prefire": 0.0824662969,
+                "b7_prefire": 0.281183004
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 46,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.60611933991575,
+                    39.778685077038652
+                ]
+            },
+            "properties": {
+                "FID": 46,
+                "Shape_Leng": 0.00101202847846,
+                "Shape_Area": 6.0678809450300005e-08,
+                "class": "Urban",
+                "ORIG_FID": 46,
+                "b1_prefire": 0.0812425017,
+                "b2_prefire": 0.126507998,
+                "b3_prefire": 0.151449993,
+                "b4_prefire": 0.223444998,
+                "b5_prefire": 0.223774999,
+                "b6_prefire": 0.197595,
+                "b7_prefire": 0.192039996
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 47,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.6118665767015,
+                    39.7697658889333
+                ]
+            },
+            "properties": {
+                "FID": 47,
+                "Shape_Leng": 0.0030736163355599999,
+                "Shape_Area": 5.8139147871999998e-07,
+                "class": "Urban",
+                "ORIG_FID": 47,
+                "b1_prefire": 0.0637250021,
+                "b2_prefire": 0.0887774974,
+                "b3_prefire": 0.0992275029,
+                "b4_prefire": 0.132750005,
+                "b5_prefire": 0.126067996,
+                "b6_prefire": 0.0982099995,
+                "b7_prefire": 0.144508004
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 48,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.60954159458194,
+                    39.773779968140524
+                ]
+            },
+            "properties": {
+                "FID": 48,
+                "Shape_Leng": 0.00124689379018,
+                "Shape_Area": 7.5492863516700003e-08,
+                "class": "Urban",
+                "ORIG_FID": 48,
+                "b1_prefire": 0.107065,
+                "b2_prefire": 0.141990006,
+                "b3_prefire": 0.153925002,
+                "b4_prefire": 0.25614199,
+                "b5_prefire": 0.215277001,
+                "b6_prefire": 0.141440004,
+                "b7_prefire": 0.249270007
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 49,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.59433145823152,
+                    39.737506012800964
+                ]
+            },
+            "properties": {
+                "FID": 49,
+                "Shape_Leng": 0.00084691754402699997,
+                "Shape_Area": 4.4005789435000003e-08,
+                "class": "Urban",
+                "ORIG_FID": 49,
+                "b1_prefire": 0.0238911994,
+                "b2_prefire": 0.046413701,
+                "b3_prefire": 0.0414087996,
+                "b4_prefire": 0.234555006,
+                "b5_prefire": 0.128047004,
+                "b6_prefire": 0.0640961975,
+                "b7_prefire": 0.699896991
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 50,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.59173754049404,
+                    39.741593038167956
+                ]
+            },
+            "properties": {
+                "FID": 50,
+                "Shape_Leng": 0.00067450191169499997,
+                "Shape_Area": 2.75850382346e-08,
+                "class": "Urban",
+                "ORIG_FID": 50,
+                "b1_prefire": 0.0359087996,
+                "b2_prefire": 0.0609475002,
+                "b3_prefire": 0.0647424981,
+                "b4_prefire": 0.258204997,
+                "b5_prefire": 0.169091001,
+                "b6_prefire": 0.102334999,
+                "b7_prefire": 0.599052012
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 51,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.59161468738502,
+                    39.741614390580743
+                ]
+            },
+            "properties": {
+                "FID": 51,
+                "Shape_Leng": 5.7377717298900002e-06,
+                "Shape_Area": 9.3423801119700003e-13,
+                "class": "Urban",
+                "ORIG_FID": 51,
+                "b1_prefire": 0.0359087996,
+                "b2_prefire": 0.0609475002,
+                "b3_prefire": 0.0647424981,
+                "b4_prefire": 0.258204997,
+                "b5_prefire": 0.169091001,
+                "b6_prefire": 0.102334999,
+                "b7_prefire": 0.599052012
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 52,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.57394598959944,
+                    39.748557226956073
+                ]
+            },
+            "properties": {
+                "FID": 52,
+                "Shape_Leng": 0.00080417472231499997,
+                "Shape_Area": 3.9076004310400001e-08,
+                "class": "Urban",
+                "ORIG_FID": 52,
+                "b1_prefire": 0.0246063005,
+                "b2_prefire": 0.044089999,
+                "b3_prefire": 0.0388237014,
+                "b4_prefire": 0.235819995,
+                "b5_prefire": 0.121448003,
+                "b6_prefire": 0.0636012033,
+                "b7_prefire": 0.717279017
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 53,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.571931901163,
+                    39.7480056498352
+                ]
+            },
+            "properties": {
+                "FID": 53,
+                "Shape_Leng": 0.00085663828121099997,
+                "Shape_Area": 4.0689210996400003e-08,
+                "class": "Urban",
+                "ORIG_FID": 53,
+                "b1_prefire": 0.0451074988,
+                "b2_prefire": 0.073693797,
+                "b3_prefire": 0.0892587975,
+                "b4_prefire": 0.196577996,
+                "b5_prefire": 0.172295004,
+                "b6_prefire": 0.124692,
+                "b7_prefire": 0.375454992
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 54,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.57431873705174,
+                    39.747013921002015
+                ]
+            },
+            "properties": {
+                "FID": 54,
+                "Shape_Leng": 0.00090724457913700005,
+                "Shape_Area": 5.1425598565999999e-08,
+                "class": "Urban",
+                "ORIG_FID": 54,
+                "b1_prefire": 0.0258025005,
+                "b2_prefire": 0.0507174991,
+                "b3_prefire": 0.0442274995,
+                "b4_prefire": 0.275804996,
+                "b5_prefire": 0.144492999,
+                "b6_prefire": 0.0736799985,
+                "b7_prefire": 0.72360599
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 55,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.57142479197962,
+                    39.746038932308174
+                ]
+            },
+            "properties": {
+                "FID": 55,
+                "Shape_Leng": 0.00082593552260999995,
+                "Shape_Area": 3.3427470705400002e-08,
+                "class": "Urban",
+                "ORIG_FID": 55,
+                "b1_prefire": 0.0303674992,
+                "b2_prefire": 0.063697502,
+                "b3_prefire": 0.0608099997,
+                "b4_prefire": 0.241760001,
+                "b5_prefire": 0.150432006,
+                "b6_prefire": 0.0996949971,
+                "b7_prefire": 0.598043025
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 56,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.57127293499997,
+                    39.746090799000036
+                ]
+            },
+            "properties": {
+                "FID": 56,
+                "Shape_Leng": 3.0432775965999998e-06,
+                "Shape_Area": 4.0219199652399998e-13,
+                "class": "Urban",
+                "ORIG_FID": 56,
+                "b1_prefire": 0.0303674992,
+                "b2_prefire": 0.063697502,
+                "b3_prefire": 0.0608099997,
+                "b4_prefire": 0.241760001,
+                "b5_prefire": 0.150432006,
+                "b6_prefire": 0.0996949971,
+                "b7_prefire": 0.598043025
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 57,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.57170662893316,
+                    39.745355676029021
+                ]
+            },
+            "properties": {
+                "FID": 57,
+                "Shape_Leng": 0.00058060805625999995,
+                "Shape_Area": 2.0456389977000001e-08,
+                "class": "Urban",
+                "ORIG_FID": 57,
+                "b1_prefire": 0.0368575007,
+                "b2_prefire": 0.061717499,
+                "b3_prefire": 0.0605349988,
+                "b4_prefire": 0.226030007,
+                "b5_prefire": 0.146307006,
+                "b6_prefire": 0.0940300003,
+                "b7_prefire": 0.57751298
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 58,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.57177330277098,
+                    39.744627509838125
+                ]
+            },
+            "properties": {
+                "FID": 58,
+                "Shape_Leng": 0.00059527587200200005,
+                "Shape_Area": 2.0398465936800001e-08,
+                "class": "Urban",
+                "ORIG_FID": 58,
+                "b1_prefire": 0.0291025005,
+                "b2_prefire": 0.0579500012,
+                "b3_prefire": 0.0585549995,
+                "b4_prefire": 0.286805004,
+                "b5_prefire": 0.155959994,
+                "b6_prefire": 0.0836075023,
+                "b7_prefire": 0.660905004
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 59,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.5692063289185,
+                    39.744152209634436
+                ]
+            },
+            "properties": {
+                "FID": 59,
+                "Shape_Leng": 0.00062269292582700002,
+                "Shape_Area": 1.7786496047799999e-08,
+                "class": "Urban",
+                "ORIG_FID": 59,
+                "b1_prefire": 0.0390025005,
+                "b2_prefire": 0.0685925037,
+                "b3_prefire": 0.0721675009,
+                "b4_prefire": 0.248223007,
+                "b5_prefire": 0.167070001,
+                "b6_prefire": 0.103793003,
+                "b7_prefire": 0.549502015
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 60,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.56909132028179,
+                    39.744194555635374
+                ]
+            },
+            "properties": {
+                "FID": 60,
+                "Shape_Leng": 1.86154231235e-05,
+                "Shape_Area": 3.4944955617700002e-12,
+                "class": "Urban",
+                "ORIG_FID": 60,
+                "b1_prefire": 0.0390025005,
+                "b2_prefire": 0.0685925037,
+                "b3_prefire": 0.0721675009,
+                "b4_prefire": 0.248223007,
+                "b5_prefire": 0.167070001,
+                "b6_prefire": 0.103793003,
+                "b7_prefire": 0.549502015
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 61,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.5187730047186,
+                    39.774200599728232
+                ]
+            },
+            "properties": {
+                "FID": 61,
+                "Shape_Leng": 0.0104765460514,
+                "Shape_Area": 6.8491118782300002e-06,
+                "class": "water",
+                "ORIG_FID": 61,
+                "b1_prefire": 0.00989374984,
+                "b2_prefire": 0.0166724995,
+                "b3_prefire": 0.00710250018,
+                "b4_prefire": 0.0104024997,
+                "b5_prefire": 0.00464124978,
+                "b6_prefire": 0.00288125011,
+                "b7_prefire": 0.188518003
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 62,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.5211429848992,
+                    39.76770428487449
+                ]
+            },
+            "properties": {
+                "FID": 62,
+                "Shape_Leng": 0.0072323982876799997,
+                "Shape_Area": 3.1991725927099999e-06,
+                "class": "water",
+                "ORIG_FID": 62,
+                "b1_prefire": 0.00803750008,
+                "b2_prefire": 0.0139774997,
+                "b3_prefire": 0.00589249982,
+                "b4_prefire": 0.00831250008,
+                "b5_prefire": 0.00358249992,
+                "b6_prefire": 0.00283999997,
+                "b7_prefire": 0.170362994
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 63,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.51980779539163,
+                    39.770841253244512
+                ]
+            },
+            "properties": {
+                "FID": 63,
+                "Shape_Leng": 0.0068222706088599998,
+                "Shape_Area": 2.78836869829e-06,
+                "class": "water",
+                "ORIG_FID": 63,
+                "b1_prefire": 0.00949500035,
+                "b2_prefire": 0.0157099999,
+                "b3_prefire": 0.00744624995,
+                "b4_prefire": 0.0104574999,
+                "b5_prefire": 0.00451749982,
+                "b6_prefire": 0.00274375011,
+                "b7_prefire": 0.168191001
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 64,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.5134350536548,
+                    39.778500104575301
+                ]
+            },
+            "properties": {
+                "FID": 64,
+                "Shape_Leng": 0.0083614364271599999,
+                "Shape_Area": 3.8685934960400001e-06,
+                "class": "water",
+                "ORIG_FID": 64,
+                "b1_prefire": 0.012135,
+                "b2_prefire": 0.0162599999,
+                "b3_prefire": 0.00842250045,
+                "b4_prefire": 0.0120524997,
+                "b5_prefire": 0.0055625001,
+                "b6_prefire": 0.00363750011,
+                "b7_prefire": 0.177288994
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 65,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.52509137583662,
+                    39.765022309148669
+                ]
+            },
+            "properties": {
+                "FID": 65,
+                "Shape_Leng": 0.0063360359812599997,
+                "Shape_Area": 2.50101701222e-06,
+                "class": "water",
+                "ORIG_FID": 65,
+                "b1_prefire": 0.0120799998,
+                "b2_prefire": 0.0287174992,
+                "b3_prefire": 0.0185700003,
+                "b4_prefire": 0.215525001,
+                "b5_prefire": 0.0856975019,
+                "b6_prefire": 0.0362524986,
+                "b7_prefire": 0.841346025
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 66,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.52257819341635,
+                    39.769915589313833
+                ]
+            },
+            "properties": {
+                "FID": 66,
+                "Shape_Leng": 0.0052681544441600002,
+                "Shape_Area": 1.70814106327e-06,
+                "class": "water",
+                "ORIG_FID": 66,
+                "b1_prefire": 0.0124925002,
+                "b2_prefire": 0.0190788005,
+                "b3_prefire": 0.0095087504,
+                "b4_prefire": 0.01241,
+                "b5_prefire": 0.00523249991,
+                "b6_prefire": 0.00322500011,
+                "b7_prefire": 0.132364005
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 67,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.52703526014906,
+                    39.765086559527809
+                ]
+            },
+            "properties": {
+                "FID": 67,
+                "Shape_Leng": 0.0036383960338200001,
+                "Shape_Area": 8.1205550320000002e-07,
+                "class": "water",
+                "ORIG_FID": 67,
+                "b1_prefire": 0.0127400002,
+                "b2_prefire": 0.0180200003,
+                "b3_prefire": 0.00990749989,
+                "b4_prefire": 0.0151461996,
+                "b5_prefire": 0.0075699999,
+                "b6_prefire": 0.00480624987,
+                "b7_prefire": 0.209099993
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 68,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.51629926593357,
+                    39.777257178385206
+                ]
+            },
+            "properties": {
+                "FID": 68,
+                "Shape_Leng": 0.0019642473351999998,
+                "Shape_Area": 2.4037169181499998e-07,
+                "class": "water",
+                "ORIG_FID": 68,
+                "b1_prefire": 0.0115162004,
+                "b2_prefire": 0.0174150001,
+                "b3_prefire": 0.00824374985,
+                "b4_prefire": 0.0113238003,
+                "b5_prefire": 0.00552124996,
+                "b6_prefire": 0.00334875006,
+                "b7_prefire": 0.157404006
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 69,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.51525887366249,
+                    39.777943068341621
+                ]
+            },
+            "properties": {
+                "FID": 69,
+                "Shape_Leng": 0.0031460672085,
+                "Shape_Area": 6.1015081106399998e-07,
+                "class": "water",
+                "ORIG_FID": 69,
+                "b1_prefire": 0.0117774997,
+                "b2_prefire": 0.0141150001,
+                "b3_prefire": 0.00616749981,
+                "b4_prefire": 0.0115574999,
+                "b5_prefire": 0.00602999981,
+                "b6_prefire": 0.00380249997,
+                "b7_prefire": 0.304089993
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 70,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.73489661497527,
+                    39.691557139436249
+                ]
+            },
+            "properties": {
+                "FID": 70,
+                "Shape_Leng": 0.0010589982396200001,
+                "Shape_Area": 6.97788417748e-08,
+                "class": "barren",
+                "ORIG_FID": 70,
+                "b1_prefire": 0.0761274993,
+                "b2_prefire": 0.115975,
+                "b3_prefire": 0.170149997,
+                "b4_prefire": 0.272421986,
+                "b5_prefire": 0.326790005,
+                "b6_prefire": 0.197512999,
+                "b7_prefire": 0.231086001
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 71,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.73433116626792,
+                    39.692088580768228
+                ]
+            },
+            "properties": {
+                "FID": 71,
+                "Shape_Leng": 0.0011230293675100001,
+                "Shape_Area": 7.8704769451199997e-08,
+                "class": "barren",
+                "ORIG_FID": 71,
+                "b1_prefire": 0.0695549995,
+                "b2_prefire": 0.103874996,
+                "b3_prefire": 0.143254995,
+                "b4_prefire": 0.233895004,
+                "b5_prefire": 0.314579993,
+                "b6_prefire": 0.197292998,
+                "b7_prefire": 0.240328997
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 72,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.74835107632332,
+                    39.699377340426807
+                ]
+            },
+            "properties": {
+                "FID": 72,
+                "Shape_Leng": 0.0010552605934100001,
+                "Shape_Area": 6.95675378756e-08,
+                "class": "barren",
+                "ORIG_FID": 72,
+                "b1_prefire": 0.0684411973,
+                "b2_prefire": 0.0996263027,
+                "b3_prefire": 0.135032997,
+                "b4_prefire": 0.223087996,
+                "b5_prefire": 0.309919,
+                "b6_prefire": 0.201279998,
+                "b7_prefire": 0.245881006
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 73,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.74754906128996,
+                    39.699363493912742
+                ]
+            },
+            "properties": {
+                "FID": 73,
+                "Shape_Leng": 0.0011324436824099999,
+                "Shape_Area": 8.0031395419900001e-08,
+                "class": "barren",
+                "ORIG_FID": 73,
+                "b1_prefire": 0.0703661963,
+                "b2_prefire": 0.104231998,
+                "b3_prefire": 0.142814994,
+                "b4_prefire": 0.237965003,
+                "b5_prefire": 0.317178994,
+                "b6_prefire": 0.201294005,
+                "b7_prefire": 0.249881998
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 74,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.74808046342505,
+                    39.700187271162321
+                ]
+            },
+            "properties": {
+                "FID": 74,
+                "Shape_Leng": 0.0010796756755700001,
+                "Shape_Area": 7.26925996267e-08,
+                "class": "barren",
+                "ORIG_FID": 74,
+                "b1_prefire": 0.0672449991,
+                "b2_prefire": 0.0975499973,
+                "b3_prefire": 0.132185996,
+                "b4_prefire": 0.218674004,
+                "b5_prefire": 0.304156989,
+                "b6_prefire": 0.196014002,
+                "b7_prefire": 0.246500999
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 75,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.71790169346872,
+                    39.706923826792398
+                ]
+            },
+            "properties": {
+                "FID": 75,
+                "Shape_Leng": 0.0010314969020000001,
+                "Shape_Area": 6.6309051124299995e-08,
+                "class": "barren",
+                "ORIG_FID": 75,
+                "b1_prefire": 0.0616487004,
+                "b2_prefire": 0.095844999,
+                "b3_prefire": 0.132502005,
+                "b4_prefire": 0.232795,
+                "b5_prefire": 0.304955006,
+                "b6_prefire": 0.189977005,
+                "b7_prefire": 0.274549991
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 76,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.7162823224886,
+                    39.706925721454326
+                ]
+            },
+            "properties": {
+                "FID": 76,
+                "Shape_Leng": 0.0010369804479500001,
+                "Shape_Area": 6.7134393527699998e-08,
+                "class": "barren",
+                "ORIG_FID": 76,
+                "b1_prefire": 0.0674924999,
+                "b2_prefire": 0.103874996,
+                "b3_prefire": 0.14474,
+                "b4_prefire": 0.250615001,
+                "b5_prefire": 0.308200002,
+                "b6_prefire": 0.193965003,
+                "b7_prefire": 0.267796993
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 77,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.71196269010871,
+                    39.710433804902209
+                ]
+            },
+            "properties": {
+                "FID": 77,
+                "Shape_Leng": 0.00108474694834,
+                "Shape_Area": 7.3246463583700004e-08,
+                "class": "barren",
+                "ORIG_FID": 77,
+                "b1_prefire": 0.0866188034,
+                "b2_prefire": 0.137645006,
+                "b3_prefire": 0.207948998,
+                "b4_prefire": 0.369991988,
+                "b5_prefire": 0.37886101,
+                "b6_prefire": 0.217794001,
+                "b7_prefire": 0.280380994
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 78,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.71196965333525,
+                    39.710962266416843
+                ]
+            },
+            "properties": {
+                "FID": 78,
+                "Shape_Leng": 0.00107179455034,
+                "Shape_Area": 7.1673473121300006e-08,
+                "class": "barren",
+                "ORIG_FID": 78,
+                "b1_prefire": 0.0845837966,
+                "b2_prefire": 0.133465007,
+                "b3_prefire": 0.194198996,
+                "b4_prefire": 0.332358986,
+                "b5_prefire": 0.359129995,
+                "b6_prefire": 0.214851007,
+                "b7_prefire": 0.262383014
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 79,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.71360604774881,
+                    39.710691158857564
+                ]
+            },
+            "properties": {
+                "FID": 79,
+                "Shape_Leng": 0.00113512699338,
+                "Shape_Area": 8.0257508357200006e-08,
+                "class": "barren",
+                "ORIG_FID": 79,
+                "b1_prefire": 0.0693349987,
+                "b2_prefire": 0.110008001,
+                "b3_prefire": 0.147572994,
+                "b4_prefire": 0.290270001,
+                "b5_prefire": 0.299207985,
+                "b6_prefire": 0.185165003,
+                "b7_prefire": 0.325910985
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 80,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.71414449175056,
+                    39.711503854233825
+                ]
+            },
+            "properties": {
+                "FID": 80,
+                "Shape_Leng": 0.0011102984957599999,
+                "Shape_Area": 7.6975979811200003e-08,
+                "class": "barren",
+                "ORIG_FID": 80,
+                "b1_prefire": 0.0828099996,
+                "b2_prefire": 0.131870002,
+                "b3_prefire": 0.192259997,
+                "b4_prefire": 0.31785199,
+                "b5_prefire": 0.365619987,
+                "b6_prefire": 0.219870001,
+                "b7_prefire": 0.246205002
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 81,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.71575846430844,
+                    39.710699799067307
+                ]
+            },
+            "properties": {
+                "FID": 81,
+                "Shape_Leng": 0.0010574377435799999,
+                "Shape_Area": 6.9866018989499995e-08,
+                "class": "barren",
+                "ORIG_FID": 81,
+                "b1_prefire": 0.0770211965,
+                "b2_prefire": 0.118051,
+                "b3_prefire": 0.165241003,
+                "b4_prefire": 0.298424006,
+                "b5_prefire": 0.352914989,
+                "b6_prefire": 0.216817006,
+                "b7_prefire": 0.287238985
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 82,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.71520505252082,
+                    39.711771207844627
+                ]
+            },
+            "properties": {
+                "FID": 82,
+                "Shape_Leng": 0.0010277671589700001,
+                "Shape_Area": 6.5918913383000001e-08,
+                "class": "barren",
+                "ORIG_FID": 82,
+                "b1_prefire": 0.0625699982,
+                "b2_prefire": 0.0988150015,
+                "b3_prefire": 0.133658007,
+                "b4_prefire": 0.234225005,
+                "b5_prefire": 0.281661987,
+                "b6_prefire": 0.182387993,
+                "b7_prefire": 0.273369014
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 83,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.71574853562295,
+                    39.748148556170939
+                ]
+            },
+            "properties": {
+                "FID": 83,
+                "Shape_Leng": 0.00107521055392,
+                "Shape_Area": 7.2155897989700002e-08,
+                "class": "barren",
+                "ORIG_FID": 83,
+                "b1_prefire": 0.0573174991,
+                "b2_prefire": 0.0872924998,
+                "b3_prefire": 0.121886998,
+                "b4_prefire": 0.243107006,
+                "b5_prefire": 0.298878014,
+                "b6_prefire": 0.180627003,
+                "b7_prefire": 0.332114011
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 84,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.71547651769308,
+                    39.749507702474084
+                ]
+            },
+            "properties": {
+                "FID": 84,
+                "Shape_Leng": 0.00105841496824,
+                "Shape_Area": 7.0005317480600005e-08,
+                "class": "barren",
+                "ORIG_FID": 84,
+                "b1_prefire": 0.0605624989,
+                "b2_prefire": 0.090125002,
+                "b3_prefire": 0.123866998,
+                "b4_prefire": 0.238735005,
+                "b5_prefire": 0.298052013,
+                "b6_prefire": 0.191764995,
+                "b7_prefire": 0.316785991
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 85,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.71305544906318,
+                    39.748696705884448
+                ]
+            },
+            "properties": {
+                "FID": 85,
+                "Shape_Leng": 0.00106110713026,
+                "Shape_Area": 7.0331734743299997e-08,
+                "class": "barren",
+                "ORIG_FID": 85,
+                "b1_prefire": 0.0584174991,
+                "b2_prefire": 0.0900150016,
+                "b3_prefire": 0.122768,
+                "b4_prefire": 0.247782007,
+                "b5_prefire": 0.30635801,
+                "b6_prefire": 0.184147999,
+                "b7_prefire": 0.337377012
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 86,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.71224805549994,
+                    39.749770785500061
+                ]
+            },
+            "properties": {
+                "FID": 86,
+                "Shape_Leng": 0.00099750371782399995,
+                "Shape_Area": 6.21332202464e-08,
+                "class": "barren",
+                "ORIG_FID": 86,
+                "b1_prefire": 0.0574549995,
+                "b2_prefire": 0.0874025002,
+                "b3_prefire": 0.121173002,
+                "b4_prefire": 0.233482003,
+                "b5_prefire": 0.292414993,
+                "b6_prefire": 0.192452997,
+                "b7_prefire": 0.316673994
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 87,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.70820216652901,
+                    39.731707869421065
+                ]
+            },
+            "properties": {
+                "FID": 87,
+                "Shape_Leng": 0.00100454931799,
+                "Shape_Area": 6.30359159978e-08,
+                "class": "barren",
+                "ORIG_FID": 87,
+                "b1_prefire": 0.0682900026,
+                "b2_prefire": 0.102527,
+                "b3_prefire": 0.138099,
+                "b4_prefire": 0.229742005,
+                "b5_prefire": 0.306632012,
+                "b6_prefire": 0.209282994,
+                "b7_prefire": 0.249138996
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 88,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.70631184304241,
+                    39.731990374535464
+                ]
+            },
+            "properties": {
+                "FID": 88,
+                "Shape_Leng": 0.0010271393719499999,
+                "Shape_Area": 6.5771534531800006e-08,
+                "class": "barren",
+                "ORIG_FID": 88,
+                "b1_prefire": 0.0665024966,
+                "b2_prefire": 0.100658,
+                "b3_prefire": 0.127855003,
+                "b4_prefire": 0.243547007,
+                "b5_prefire": 0.300994992,
+                "b6_prefire": 0.198832005,
+                "b7_prefire": 0.31150201
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 89,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.70631905713846,
+                    39.733329415845532
+                ]
+            },
+            "properties": {
+                "FID": 89,
+                "Shape_Leng": 0.00106227091772,
+                "Shape_Area": 7.0472344258400001e-08,
+                "class": "barren",
+                "ORIG_FID": 89,
+                "b1_prefire": 0.0678912029,
+                "b2_prefire": 0.102692001,
+                "b3_prefire": 0.144492999,
+                "b4_prefire": 0.246545002,
+                "b5_prefire": 0.318829,
+                "b6_prefire": 0.205762997,
+                "b7_prefire": 0.260978997
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 90,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.7063135690419,
+                    39.73440978255227
+                ]
+            },
+            "properties": {
+                "FID": 90,
+                "Shape_Leng": 0.0011352683333800001,
+                "Shape_Area": 8.0468448067100005e-08,
+                "class": "barren",
+                "ORIG_FID": 90,
+                "b1_prefire": 0.066914998,
+                "b2_prefire": 0.102692001,
+                "b3_prefire": 0.140105993,
+                "b4_prefire": 0.244359002,
+                "b5_prefire": 0.303716987,
+                "b6_prefire": 0.197993994,
+                "b7_prefire": 0.271162987
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 91,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.70392053956888,
+                    39.736840789503901
+                ]
+            },
+            "properties": {
+                "FID": 91,
+                "Shape_Leng": 0.00096628681186999995,
+                "Shape_Area": 5.7364169277999999e-08,
+                "class": "barren",
+                "ORIG_FID": 91,
+                "b1_prefire": 0.0682075024,
+                "b2_prefire": 0.106321998,
+                "b3_prefire": 0.142458007,
+                "b4_prefire": 0.240632996,
+                "b5_prefire": 0.295439988,
+                "b6_prefire": 0.202572003,
+                "b7_prefire": 0.256271005
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 92,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.70388910586222,
+                    39.736031478308817
+                ]
+            },
+            "properties": {
+                "FID": 92,
+                "Shape_Leng": 0.00104669941359,
+                "Shape_Area": 6.8458963043200006e-08,
+                "class": "barren",
+                "ORIG_FID": 92,
+                "b1_prefire": 0.0635875016,
+                "b2_prefire": 0.0979074985,
+                "b3_prefire": 0.133849993,
+                "b4_prefire": 0.223885,
+                "b5_prefire": 0.30448699,
+                "b6_prefire": 0.205074996,
+                "b7_prefire": 0.251681
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 93,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.63085238923597,
+                    39.633617917468527
+                ]
+            },
+            "properties": {
+                "FID": 93,
+                "Shape_Leng": 0.0010528274611800001,
+                "Shape_Area": 6.8904332269000001e-08,
+                "class": "barren",
+                "ORIG_FID": 93,
+                "b1_prefire": 0.074697502,
+                "b2_prefire": 0.107368,
+                "b3_prefire": 0.150542006,
+                "b4_prefire": 0.259030014,
+                "b5_prefire": 0.356269985,
+                "b6_prefire": 0.22405,
+                "b7_prefire": 0.264880002
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 94,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.63625640097324,
+                    39.633616051360121
+                ]
+            },
+            "properties": {
+                "FID": 94,
+                "Shape_Leng": 0.00104510978933,
+                "Shape_Area": 6.8235689075400001e-08,
+                "class": "barren",
+                "ORIG_FID": 94,
+                "b1_prefire": 0.0859725028,
+                "b2_prefire": 0.132035002,
+                "b3_prefire": 0.179142997,
+                "b4_prefire": 0.301297009,
+                "b5_prefire": 0.30913499,
+                "b6_prefire": 0.198887005,
+                "b7_prefire": 0.25425601
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 95,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.63276404921673,
+                    39.634158885379463
+                ]
+            },
+            "properties": {
+                "FID": 95,
+                "Shape_Leng": 0.00092090105435599996,
+                "Shape_Area": 5.2340583095099997e-08,
+                "class": "barren",
+                "ORIG_FID": 95,
+                "b1_prefire": 0.0793725029,
+                "b2_prefire": 0.11603,
+                "b3_prefire": 0.160359994,
+                "b4_prefire": 0.267224997,
+                "b5_prefire": 0.351128012,
+                "b6_prefire": 0.229632005,
+                "b7_prefire": 0.249926999
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 96,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.63112824009241,
+                    39.639282887637343
+                ]
+            },
+            "properties": {
+                "FID": 96,
+                "Shape_Leng": 0.0010480269883899999,
+                "Shape_Area": 6.86335525287e-08,
+                "class": "barren",
+                "ORIG_FID": 96,
+                "b1_prefire": 0.0819024965,
+                "b2_prefire": 0.123125002,
+                "b3_prefire": 0.171360001,
+                "b4_prefire": 0.296209991,
+                "b5_prefire": 0.337680012,
+                "b6_prefire": 0.204497993,
+                "b7_prefire": 0.267019004
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 97,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.63434817183473,
+                    39.641162024384514
+                ]
+            },
+            "properties": {
+                "FID": 97,
+                "Shape_Leng": 0.00112423395274,
+                "Shape_Area": 7.8779581366999997e-08,
+                "class": "barren",
+                "ORIG_FID": 97,
+                "b1_prefire": 0.0815450028,
+                "b2_prefire": 0.121831998,
+                "b3_prefire": 0.168335006,
+                "b4_prefire": 0.287656993,
+                "b5_prefire": 0.309684992,
+                "b6_prefire": 0.192232996,
+                "b7_prefire": 0.261676013
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 98,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.63032349768368,
+                    39.643322674753961
+                ]
+            },
+            "properties": {
+                "FID": 98,
+                "Shape_Leng": 0.0010795147523999999,
+                "Shape_Area": 7.27028927432e-08,
+                "class": "barren",
+                "ORIG_FID": 98,
+                "b1_prefire": 0.0779149979,
+                "b2_prefire": 0.117486998,
+                "b3_prefire": 0.16234,
+                "b4_prefire": 0.259579986,
+                "b5_prefire": 0.326267987,
+                "b6_prefire": 0.213159993,
+                "b7_prefire": 0.230470002
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 99,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -121.62897282016395,
+                    39.644123136977917
+                ]
+            },
+            "properties": {
+                "FID": 99,
+                "Shape_Leng": 0.00108498940525,
+                "Shape_Area": 7.3462706747000004e-08,
+                "class": "barren",
+                "ORIG_FID": 99,
+                "b1_prefire": 0.0797849968,
+                "b2_prefire": 0.119248003,
+                "b3_prefire": 0.164430007,
+                "b4_prefire": 0.259635001,
+                "b5_prefire": 0.289418012,
+                "b6_prefire": 0.185467005,
+                "b7_prefire": 0.224506006
+            }
+        }
+    ]
+}

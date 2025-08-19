@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "class": "Forest",
+    "palette": "006400"
+  },
+  {
+    "id": 2,
+    "class": "water",
+    "palette": "0000FF"
+  },
+  {
+    "id": 3,
+    "class": "Urban",
+    "palette": "FF0000"
+  },
+  {
+    "id": 6,
+    "class": "barren",
+    "palette": "A9A9A9"
+  }
+]

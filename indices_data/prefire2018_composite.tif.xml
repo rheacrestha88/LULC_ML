@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="en"><Esri><CreaDate>20250816</CreaDate><CreaTime>22231500</CreaTime><ArcGISFormat>1.0</ArcGISFormat><SyncOnce>TRUE</SyncOnce><DataProperties><lineage><Process ToolSource="c:\program files\arcgis\pro\Resources\ArcToolbox\toolboxes\Data Management Tools.tbx\CompositeBands" Date="20250816" Time="222315">CompositeBands butte_prefire2018_nodata.tif;prefire_ndvi.tif D:\personal\scikit_learn\LULC_ML\indices_data\prefire2018_composite.tif</Process></lineage></DataProperties></Esri></metadata>
